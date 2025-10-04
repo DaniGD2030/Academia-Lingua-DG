@@ -1,0 +1,178 @@
+*{
+    font-family: "Figtree", sans-serif;
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+#mainCursos{
+    background-color: #e8d1a7;
+}
+#mainCursos header{
+     background-color: #442d1c;
+     padding: 70px;
+}
+header nav ul{
+    display: flex;
+}
+header{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+main header h1{
+    color: white;
+    font-size: 8em;
+    font-weight:bolder;
+    text-align: center;
+}
+
+header nav ul li a{
+    list-style: none;
+    text-decoration: none;
+    color:white;
+    font-size: 1.5em;
+    justify-content: center;
+    margin-right: 40px;
+}
+header nav{
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 20px;
+    align-items:flex-end;
+}
+
+header nav ul{
+    margin-left: 20px;
+    list-style: none;
+    font-weight:500;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}
+
+header nav ul li a:hover{
+    color: #e8d1a7;
+}
+
+#descripcion{
+    padding: 20px;
+    text-align: justify;
+}
+#descripcion p{
+    font-size: 1.2em;
+    color:#e8d1a7;
+    text-align: center;
+}
+
+#ingles{
+    background-color:#9d9167;
+    padding: 20px;
+    margin: 50px;
+    text-align: center;
+}
+
+#ingles h2{
+    color: #442d1c;
+    font-size: 2em;
+    font-style: italic;
+    padding: 10px;
+    text-align: center;
+}
+
+#ingles p{
+    font-size: 1.5em;
+    text-align: center;
+    padding: 15px;
+    justify-content:center;
+}
+
+#ingles img{
+    justify-content: center;
+    align-items: center;
+    width: 500px;
+    height: 300px;
+    padding: 20px;
+}
+
+#frances{
+    background-color:#9d9167;
+    padding: 20px;
+    margin: 50px;
+    text-align: center;
+}
+
+#frances h2{
+    color: #442d1c;
+    font-size: 2em;
+    font-style: italic;
+    padding: 10px;
+    text-align: center;
+}
+
+#frances p{
+    font-size: 1.5em;
+    text-align: center;
+    padding: 15px;
+    justify-content:center;
+}
+
+#frances img{
+    justify-content: center;
+    align-items: center;
+    width: 500px;
+    height: 300px;
+    padding: 20px;
+}
+
+#aleman{
+    background-color:#9d9167;
+    padding: 20px;
+    margin: 50px;
+    text-align: center;
+}
+
+#aleman h2{
+    color: #442d1c;
+    font-size: 2em;
+    font-style: italic;
+    padding: 10px;
+    text-align: center;
+}
+
+#aleman p{
+    font-size: 1.5em;
+    text-align: center;
+    padding: 15px;
+    justify-content:center;
+}
+
+#aleman img{
+    justify-content: center;
+    align-items: center;
+    width: 500px;
+    height: 300px;
+    padding: 20px;
+}
+
+footer{
+    background-color: #442d1c;
+    text-align: center;
+    color: white;
+    padding: 10px;
+}
+
+footer ul{
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+footer ul li{
+    list-style: none;
+    margin: 0 10px;
+}
+footer ul li a img{
+    max-width: 30px;
+    max-height: 20px;
+}
+

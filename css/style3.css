@@ -1,0 +1,209 @@
+*{
+    font-family: "Figtree", sans-serif;
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+main{
+    background-color: #e8d1a7;
+}
+main header{
+     background-color: #442d1c;
+     padding: 100px;
+}
+header nav ul{
+    display: flex;
+}
+header{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+main header h1{
+    color: white;
+    font-size: 8em;
+    font-weight:bolder;
+    text-align: center;
+}
+
+header nav ul li a{
+    list-style: none;
+    text-decoration: none;
+    color:white;
+    font-size: 1.5em;
+    justify-content: center;
+    margin-right: 40px;
+}
+header nav{
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 20px;
+    align-items:flex-end;
+}
+
+header nav ul{
+    margin-left: 20px;
+    list-style: none;
+    font-weight:500;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}
+
+header nav ul li a:hover{
+    color: #e8d1a7;
+}
+
+#linea{
+    height: 30px;
+    background-color: #9d9167;
+}
+
+#descripcion{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    text-align: justify;
+}
+#descripcion p{
+    font-size: 1.2em;
+    color: black;
+    text-align: center;
+}
+#descripcion img{
+    width: 300px;
+    display: block;
+    margin: auto;
+    padding: 20px;
+}
+
+article{
+    background-color:#9d9167;
+    padding: 10px;
+    text-align: center;
+}
+#formulario{
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+#formulario fieldset{
+    border: 2px solid #442d1c;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 10px;
+    width: 50%;
+}
+#formulario fieldset label{
+    font-size: 1em;
+    color: #442d1c;
+    font-weight: 600;
+    margin-right: 10px;
+}
+#formulario fieldset input, #formulario fieldset select, #formulario fieldset textarea{
+    font-size: 0.8em;
+    padding: 7px;
+    margin: 10px 0;
+    width: 70%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+#divGenero{
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+}
+
+#formulario input[type="submit"]{
+    background-color: #442d1c;
+    color: white;
+    font-size: 1em;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#formulario input[type="submit"]:hover{
+    background-color: #e8d1a7;
+    color: #442d1c;
+    border: 2px solid #442d1c;
+}
+
+#bienvenida{
+    font-size: 1.3em;
+    padding: 20px;
+    text-align: center;
+}
+#bienvenida p{
+    margin-bottom: 20px;
+}
+#imgBien{
+    width: 700px;
+    height: 500px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+aside{
+    background-color:#9d9167;
+    padding: 20px;
+    text-align: center;
+}
+
+#faqs{
+    padding: 20px;
+    background-color: #e8d1a7;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+aside h3{
+    color:#442d1c;
+    font-size: 2em;
+    font-weight: bolder;
+    margin-bottom: 10px;
+}
+
+aside h4{
+    color:#743014;
+    text-align: center;
+    font-size: 1em;
+    font-weight: 300;
+    margin-bottom: 10px;
+}
+aside p{
+    font-size: 1em;
+    text-align: center;
+    color: black;
+    margin-bottom: 10px;
+}
+
+footer{
+    background-color: #442d1c;
+    text-align: center;
+    color: white;
+    padding: 10px;
+}
+
+footer ul{
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+footer ul li{
+    list-style: none;
+    margin: 0 10px;
+}
+footer ul li a img{
+    max-width: 30px;
+    max-height: 20px;
+}

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="css/style3.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academia Lingua- Únetenos</title>
+</head>
+<body>
+    <main id="mainContacto">
+        <header>
+            <nav>
+               <ul>
+                     <li><a href="index.html">Inicio</a></li>
+                     <li><a href="index1.html">¿Quiénes somos?</a></li>
+                     <li><a href="index2.html">Cursos</a></li>
+                     <li><a href="index3.html">Registro</a></li>
+               </ul>
+            </nav>
+            <h1>Se parte de nuestra comunidad</h1>
+        </header>
+        <div id="linea">
+        </div>
+        
+        <section id="descripcion">
+            <p>
+                ¿Listo para dar el siguiente paso en tu viaje de aprendizaje de idiomas? 
+                ¡Nos encantaría saber de ti! Ya sea que tengas preguntas sobre nuestros cursos, 
+                horarios o cualquier otra cosa, estamos aquí para ayudarte.
+            </p>
+            <p>
+                Llena el siguiente formulario y nos pondremos en contacto contigo lo antes posible.
+            </p>
+             <img src="images/book.jpeg" alt="libro">
+        </section>
+        <article>
+            <h3> Formulario de inscripción</h3>
+            <form  id="formulario" method="POST">
+                <fieldset>
+                    <legend>Para la fase 1</legend>
+                    <label id="nombre" for="nombre">Nombre completo:</label>
+                    <input type="text" name="nombre" placeholder="Ingresa tu nombre completo"required>
+                     <br>
+                    <label id="edad" for="edad">Edad:</label>
+                    <input type="number" name="edad" min="0" max="100">
+                    <br>
+                    <div id="divGenero">
+                     <label id="genero" for="gen">Género:</label>
+                     <input type="radio" name="gen">Femenino
+                     <input type="radio" name="gen">Masculino
+                     <input type="radio" name="gen">Otro
+                     <input type="radio" name="gen">Prefiero no decirlo
+                    </div>
+                    <br>
+                    <label id="idioma" for="idioma">Idioma de interés:</label>
+                     <select name="idioma" id="idioma">
+                        <option value="1">Inglés</option>
+                        <option value="2">Francés</option>
+                        <option value="3">Alemán</option>
+                     </select>
+                    <br>
+                     <label id="correo" for="correo">Correo electrónico:</label>
+                     <input type="email" name="correo" placeholder="Ingresa tu correo electrónico" required>
+                    <br>
+                     <label id="telefono" for="telefono">Teléfono:</label>
+                     <input type="tel" name="telefono" placeholder="Ingresa tu número telefónico">
+                    <br>
+                     <label id="dudas" for="dudas">Dudas o comentarios:</label>
+                     <textarea name="mensaje" rows="4" cols="50" placeholder="Escribe tu mensaje aquí..."></textarea>
+                </fieldset>
+                <input type="submit" value="Enviar">
+            </form>
+        </article>
+        <section id="bienvenida">
+            <p>¡Esperamos darte la bienvenida a nuestra academia y ayudarte a alcanzar tus metas lingüísticas!</p>
+            <img id="imgBien" src="images/bienvenida.jpeg" alt="bienvenido">
+        </section>
+        <br>
+        <aside>
+            <h3>Preguntas frecuentes</h3>
+            <br>
+            <div id="faqs">
+            <h4>¿Qué niveles de idioma ofrecen?</h4>
+            <p>Ofrecemos cursos desde nivel principiante hasta avanzado en inglés, francés y alemán.</p>
+            <h4>¿Cuáles son los horarios de las clases?</h4>  
+            <p>Nuestros cursos están disponibles en horarios matutinos, vespertinos y fines de semana para adaptarse a tu agenda.</p>
+            <h4>¿Ofrecen clases en línea?</h4>
+            <p>Sí, ofrecemos tanto clases presenciales como en línea para mayor flexibilidad.</p>
+            <h4>¿Cuál es el costo de los cursos?</h4>
+            <p>Los costos varían según el curso y la duración. Contáctanos para obtener información detallada.</p>
+            </div>
+            
+        </aside>
+    </main>
+    <footer>
+            <p>&copy; 2025 Academia Lingua | Contacto: acaLingua@gmail.com</p>
+            <nav>
+                <ul>
+                    <li><a href="https://www.facebook.com/"><img src="images/facebook.png" alt="instagram"></a></li>
+                    <li><a href="https://www.instagram.com/"><img src="images/instagram.png" alt="fa-facebook"></a></li>
+                </ul>
+            </nav>
+        </footer>
+</body>
+</html>

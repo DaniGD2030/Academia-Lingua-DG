@@ -1,0 +1,199 @@
+*{
+    font-family: "Figtree", sans-serif;
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+main{
+    background-color: #e8d1a7;
+}
+main header{
+     background-color: #442d1c;
+     padding: 100px;
+}
+header nav ul{
+    display: flex;
+}
+header{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+main header h1{
+    color: white;
+    font-size: 8em;
+    font-weight:bolder;
+    text-align: center;
+}
+
+header nav ul li a{
+    list-style: none;
+    text-decoration: none;
+    color:white;
+    font-size: 1.5em;
+    justify-content: center;
+    margin-right: 40px;
+}
+header nav{
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 20px;
+    align-items:flex-end;
+}
+
+header nav ul{
+    margin-left: 20px;
+    list-style: none;
+    font-weight:500;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}
+
+header nav ul li a:hover{
+    color: #e8d1a7;
+}
+#menuSecundario ul{
+    background-color: #9d9167;
+    margin-bottom: 20px;
+    padding: 20px;
+    list-style: none;
+    font-weight:bold;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}
+
+#menuSecundario ul li a{
+    list-style: none;
+    text-decoration: none;
+    color:white;
+    font-size: 1em;
+    justify-content: center;
+    margin-right: 40px;
+}
+#menuSecundario ul li a:hover{
+    color:#743014;
+}
+
+#descripcion{
+    padding: 20px;
+    text-align: justify;
+}
+
+#descripcion img{
+    width: 40%;
+    float: left;
+    margin-right: 20px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.3);
+}
+#descripcion p{
+    font-size: 1.5em;
+    text-align: justify;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+h2{
+    color:#743014;
+    padding: 20px;
+    font-size: 2em;
+}
+
+#mi, #vi{
+    background-color:#9d9167;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.3);
+}
+#mision{
+    display: flex;
+    flex-direction:inherit;
+    justify-content: center;
+    padding: 20px;
+    text-align: justify;
+    font-size: 1.5em;
+}
+#mision p{
+    text-align: justify;
+}
+#vision{
+    display: flex;
+    flex-direction:inherit;
+    justify-content: center;
+    padding: 20px;
+    text-align: justify;
+    font-size: 1.5em;
+}
+#vision p{
+    text-align: justify;
+}
+
+#sedes{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: justify;
+    font-size: 1.5em;
+}
+#sedes p{
+    text-align: justify;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+#sedes div{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+    gap: 20px;
+}
+
+#sedes div img{
+    width: 300px;
+    height: 400px;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#sedes div h4{
+    text-align: center;
+    font-size: 1em;
+    color:#442d1c;
+    padding: 5px;
+}
+#sedes div p{
+    text-align: center;
+    font-size: 1em;
+    color:#442d1c;
+    padding: 5px;
+}
+
+footer{
+    background-color: #442d1c;
+    text-align: center;
+    color: white;
+    padding: 10px;
+}
+
+footer ul{
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+footer ul li{
+    list-style: none;
+    margin: 0 10px;
+}
+footer ul li a img{
+    max-width: 30px;
+    max-height: 20px;
+}
